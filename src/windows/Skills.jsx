@@ -1,4 +1,3 @@
-import { CONFIG } from '../data.js';
 import TechIcon from '../components/TechIcon.jsx';
 import Window, { Accent, Bar, Body, Rule, Tagline } from '../components/Window.jsx';
 
@@ -89,10 +88,14 @@ export default function Skills({ onOpen, ...win }) {
             ))}
           </div>
           <Rule />
-          
-          <a href={`mailto:${CONFIG.email}?subject=Skill%20suggestion`} className="inline-flex items-center gap-[7px] self-start rounded-[9px] border border-solid border-line bg-[#0003] px-3 py-2 text-[12px] text-blue hover:border-blue">
-            <span aria-hidden="true">+</span>Suggest a Skill
-          </a>
+
+          <Rule />
+          <div className="flex flex-wrap gap-2 text-[12px]">
+            <span>Learning many more in progress...</span>
+            {LEARNING.map((skill) => (
+              <span key={skill.name} className={`${card} rounded-[20px] px-2 py-1`}><Skill {...skill} /></span>
+            ))}
+          </div>
         </div>
       </Body>
     </Window>
