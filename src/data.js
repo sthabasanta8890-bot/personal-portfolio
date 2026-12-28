@@ -29,8 +29,8 @@ export const ICONS = [
 ];
 
 export const PROJECTS = [
-  { title: 'E-Local Store', href: 'https://bselectronics.com.np', image: 'images/projects/e-local.png', art: null, tags: ['Laravel', 'Filament', 'MySQL'] },
-  { title: 'Portfolio Website', href: 'https://basantashrestha1.com.np', image: 'images/projects/portfolio.png', art: 0, tags: ['React', 'Tailwind CSS', 'JavaScript'] },
+  { title: 'E-Local Store', href: 'https://bselectronics.com.np', image: 'images/project/storesite.png', art: null, tags: ['Laravel', 'Filament', 'MySQL'] },
+  { title: 'Portfolio Website', href: 'https://basantashrestha1.com.np', image: 'images/project/portfolio.png', art: 0, tags: ['React', 'Tailwind CSS', 'JavaScript'] },
   { title: 'Admin Dashboard', href: 'projects/project-three.html', art: 1, tags: ['PHP', 'MySQL', 'Filament'] },
   { title: 'Web App Project', href: 'projects/project-four.html', art: 2, tags: ['Python', 'JavaScript', 'Render'] },
 ];
