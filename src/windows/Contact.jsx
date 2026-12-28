@@ -10,11 +10,21 @@ const dot = <i className="size-[5px] rounded-full bg-blue" />;
 export default function Contact({ onOpen, ...win }) {
   const [status, setStatus] = useState('');
 
-  function send(event) {
+  async function send(event) {
     event.preventDefault();
-    const data = new FormData(event.target);
-    const body = `${data.get('message')}\n\n${data.get('name')}\n${data.get('email')}`;
-    window.location.href = `mailto:${CONFIG.email}?subject=${encodeURIComponent(data.get('subject'))}&body=${encodeURIComponent(body)}`;
+    const form = event.target;
+    const data = new FormData(form);
+    data.append('access_key', 'a6361cf8-e32c-4053-b3fc-4edde1c05d6e');
+    setStatus('Sending...');
+    try {
+      const response = await fetch('https://api.web3forms.com/submit', { method: 'POST', body: data });
+      const result = await response.json();
+      if (!result.success) throw new Error(result.message);
+      form.reset();
+      setStatus('Message sent. Thank you!');
+    } catch {
+      setStatus('Could not send. Please use Copy Email instead.');
+    }
   }
 
   async function copyEmail() {
