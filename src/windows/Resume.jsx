@@ -30,23 +30,9 @@ export default function Resume({ onOpen, ...win }) {
           <Tagline words={['PDF', 'Print', 'Ready']} />
         </div>
         <div className="grid grid-cols-[1.15fr_1fr] items-start gap-7 px-[34px] py-9 max-lg:px-[26px] max-lg:pt-6 max-lg:pb-9 phone:grid-cols-1 phone:gap-5 phone:px-[18px] phone:pt-[22px] phone:pb-[34px]">
-          <div aria-hidden="true" className="flex aspect-[210/297] flex-col gap-2.5 overflow-hidden rounded-xl border border-solid border-white/[.22] bg-[rgba(20,26,38,.72)] px-4 py-[18px] phone:w-full phone:max-w-[280px] phone:justify-self-center">
-            <Lines set={0} />
-            <Head>Summary</Head>
-            <Lines set={1} />
-            <Head>Stack: Laravel &bull; Filament &bull; React &bull; APIs</Head>
-            <div className="flex flex-wrap gap-1">
-              {['Laravel', 'Filament', 'React', 'PHP', 'MySQL', 'Python'].map((chip) => (
-                <span key={chip} className="rounded-[3px] bg-white/10 px-[5px] py-0.5 text-[7px] text-[#cfd6e2]">{chip}</span>
-              ))}
-            </div>
-            <div className="grid grid-cols-2 gap-3">
-              <div className="flex flex-col gap-[7px]"><Head>Projects</Head><Lines set={2} /></div>
-              <div className="flex flex-col gap-[7px]"><Head>Experience</Head><Lines set={3} /></div>
-            </div>
-            <Head>Contact</Head>
-            <Lines set={4} />
-          </div>
+          <a href="resume.pdf" target="_blank" rel="noopener noreferrer" className="block phone:w-full phone:max-w-[280px] phone:justify-self-center">
+            <img src="images/resume-preview.png" alt="Preview of my resume" className="block aspect-[210/297] w-full rounded-xl border border-solid border-white/[.22] object-cover object-top" />
+          </a>
           <div className="flex flex-col gap-3.5 phone:-order-1">
             <a href="resume.pdf" download="Resume.pdf" className={`${button} border-blue bg-blue text-[#06101f] shadow-[0_0_22px_rgba(77,163,255,.35)] hover:bg-[#fff1]`}>
               <svg {...icon}><path d="M12 4v11M7 11l5 5 5-5M5 20h14" /></svg>Download PDF
