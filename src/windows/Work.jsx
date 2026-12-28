@@ -63,7 +63,9 @@ export default function Work({ onOpen, ...win }) {
             {PROJECTS.map((project) => (
               <a key={project.title} href={project.href} className="flex min-w-0 flex-col gap-[7px] rounded-xl border border-solid border-[rgba(155,190,225,.27)] bg-[rgba(8,12,20,.5)] p-[9px] text-white transition-all duration-200 ease-[ease] hover:-translate-y-0.5 hover:border-[#32a5ff] hover:bg-[rgba(30,55,75,.6)] focus-visible:border-[#32a5ff] phone:p-[7px]">
                 <div aria-hidden="true" className="flex h-[60px] items-end justify-center overflow-hidden rounded-[7px] border border-solid border-[rgba(155,190,225,.15)] bg-[rgba(60,80,100,.3)]">
-                  {project.art !== null && <Art type={project.art} />}
+                  {project.image
+                    ? <img src={project.image} alt="" className="size-full object-cover object-top" />
+                    : project.art !== null && <Art type={project.art} />}
                 </div>
                 <h3 className="text-[14px] leading-[1.3] font-semibold text-[#f4f7fa] phone:text-[12px]">{project.title}</h3>
                 <div className="flex flex-wrap gap-1 tracking-[.01em]">

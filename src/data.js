@@ -18,7 +18,7 @@ export const HERO = {
 export const TERMINAL = {
   whoami: 'Basanta Shrestha - Software Developer from Dhading Gajuri, currently in Kathmandu.',
   skills: 'Laravel, Filament, PHP, React, MySQL, REST APIs',
-  projects: 'E-Commerce Store, Portfolio Website, Admin Dashboard, Web App Project',
+  projects: 'E-local Store, Portfolio Website, Admin Dashboard, Web App Project',
   contact: CONFIG.email,
 };
 
@@ -29,8 +29,8 @@ export const ICONS = [
 ];
 
 export const PROJECTS = [
-  { title: 'E-Commerce Store', href: 'projects/project-one.html', art: null, tags: ['Laravel', 'Filament', 'MySQL'] },
-  { title: 'Portfolio Website', href: 'projects/project-two.html', art: 0, tags: ['HTML', 'CSS', 'JavaScript'] },
+  { title: 'E-Local Store', href: 'https://bselectronics.com.np', image: 'images/projects/e-local.png', art: null, tags: ['Laravel', 'Filament', 'MySQL'] },
+  { title: 'Portfolio Website', href: 'https://basantashrestha1.com.np', image: 'images/projects/portfolio.png', art: 0, tags: ['React', 'Tailwind CSS', 'JavaScript'] },
   { title: 'Admin Dashboard', href: 'projects/project-three.html', art: 1, tags: ['PHP', 'MySQL', 'Filament'] },
   { title: 'Web App Project', href: 'projects/project-four.html', art: 2, tags: ['Python', 'JavaScript', 'Render'] },
 ];
