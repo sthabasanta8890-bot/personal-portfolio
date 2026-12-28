@@ -13,9 +13,9 @@ export default function About({ onOpen, ...win }) {
           Hi, my name is <Strong>{CONFIG.name}</Strong>. I'm a passionate software developer from Gajuri, Dhading, currently living in Kathmandu.
         </p>
         <p className={text}>
-          I love making creative designs and solving problems with clean logic. I'm strongest in <Strong>Laravel</Strong>, <Strong>Filament</Strong> and <Strong>backend logic</Strong>, where I turn ideas into systems that work well and are easy to use.
+          I love making creative designs and solving problems with clean logic. I'm strongest in <Strong>Laravel</Strong>, <Strong>Filament</Strong> and <Strong>backend logic</Strong>, turning rough ideas into solid systems that feel effortless to use.
         </p>
-        <p className={text}>My goal is to become the best developer in the industry, and I'm learning and building a little more every day.</p>
+        <p className={text}>My goal is to become <strong>the best developer</strong> in the industry, and I'm learning and building a little more every day.</p>
       </Body>
     </Window>
   );
