@@ -1,3 +1,4 @@
+import { CONFIG } from '../data.js';
 import TechIcon from '../components/TechIcon.jsx';
 import Window, { Accent, Bar, Body, Rule, Tagline } from '../components/Window.jsx';
 
