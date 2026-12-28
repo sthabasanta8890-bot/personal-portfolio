@@ -1,11 +1,11 @@
 // Your name, links, intro, projects, experience and terminal answers. Edit them here.
 export const CONFIG = {
-  name: 'Basants Shrestha',
+  name: 'Basanta Shrestha',
   email: 'sthabasanta8890@gmail.com',
-  github: 'https://github.com/[username]',
-  linkedin: 'https://linkedin.com/in/[username]',
-  facebook: 'https://facebook.com/[username]',
-  workGithub: 'https://github.com/YOUR-USERNAME',
+  github: 'https://github.com/sthabasanta8890-bot',
+  linkedin: 'https://linkedin.com/in/basanta-shrestha-281577384',
+  facebook: 'https://facebook.com/basanta.srestha.370429',
+  workGithub: 'https://github.com/sthabasanta8890-bot',
   chess: 'https://www.chess.com/member/basant_30',
 };
 
