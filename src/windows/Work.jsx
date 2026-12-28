@@ -12,6 +12,8 @@ const LOGOS = {
   Python: LOGO_PATH + 'python.svg',
   JavaScript: LOGO_PATH + 'javascript.svg',
   GitHub: LOGO_PATH + 'github.svg',
+  React: LOGO_PATH + 'react.svg',
+  'Tailwind CSS': LOGO_PATH + 'tailwindcss.svg',
 };
 const hide = (e) => { e.currentTarget.style.display = 'none'; };
 
